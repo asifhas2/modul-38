@@ -1,0 +1,11 @@
+.country{
+border: 2px solid blue;
+margin: 40px;
+padding: 30px;
+border-radius: 8px;
+}
+
+.country-visited{
+    background:antiquewhite;
+    color:black;
+}
